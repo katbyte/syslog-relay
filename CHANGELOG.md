@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **The licence is now AGPL-3.0.** Anyone who runs a changed copy for others over a network must share their changes.
+
 ## 0.2.0 (2026-10-18)
 
 - **Fields of your own can be added to every row**, with `SYSLOG_RELAY_EXTRA_FIELDS`, as VictoriaLogs' `-syslog.extraFields` adds them: `site=home`, say. Each replaces any field of the same name in the line.
