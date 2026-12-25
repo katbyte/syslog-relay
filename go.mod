@@ -6,7 +6,7 @@ require (
 	github.com/VictoriaMetrics/VictoriaLogs v1.52.2-0.20261001104708-915d91904bf7
 	github.com/VictoriaMetrics/VictoriaMetrics v1.158.0
 	github.com/gookit/color v1.6.3
-	github.com/katbyte/go-kt v0.9.3
+	github.com/katbyte/go-kt v0.10.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
