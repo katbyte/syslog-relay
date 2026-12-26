@@ -2,7 +2,6 @@
 
 [![GitHub release](https://img.shields.io/github/v/release/katbyte/syslog-relay?color=blueviolet)](https://github.com/katbyte/syslog-relay/releases/latest)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/katbyte/syslog-relay?color=00ADD8)](https://github.com/katbyte/syslog-relay/blob/main/go.mod)
-[![License](https://img.shields.io/github/license/katbyte/syslog-relay?color=blue)](https://github.com/katbyte/syslog-relay/blob/main/LICENSE)
 ![build](https://github.com/katbyte/syslog-relay/actions/workflows/build.yaml/badge.svg)
 ![tests](https://github.com/katbyte/syslog-relay/actions/workflows/pr-tests.yaml/badge.svg)
 ![acceptance](https://github.com/katbyte/syslog-relay/actions/workflows/pr-acceptance.yaml/badge.svg)
