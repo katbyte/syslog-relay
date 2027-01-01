@@ -1,10 +1,10 @@
 module github.com/katbyte/syslog-relay
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/VictoriaMetrics/VictoriaLogs v1.52.2-0.20261001104708-915d91904bf7
-	github.com/VictoriaMetrics/VictoriaMetrics v1.158.0
+	github.com/VictoriaMetrics/VictoriaMetrics v1.159.0
 	github.com/gookit/color v1.6.3
 	github.com/katbyte/go-kt v0.12.1
 	github.com/prometheus/client_golang v1.25.0
@@ -14,14 +14,14 @@ require (
 )
 
 require (
-	github.com/VictoriaMetrics/metrics v1.45.0 // indirect
+	github.com/VictoriaMetrics/metrics v1.45.1 // indirect
 	github.com/VictoriaMetrics/metricsql v0.87.6 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
-	github.com/klauspost/compress v1.20.5 // indirect
+	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
@@ -36,7 +36,7 @@ require (
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	github.com/valyala/fastjson v1.6.10 // indirect
 	github.com/valyala/fastrand v1.1.0 // indirect
-	github.com/valyala/gozstd v1.28.0 // indirect
+	github.com/valyala/gozstd v1.28.1 // indirect
 	github.com/valyala/histogram v1.2.0 // indirect
 	github.com/valyala/quicktemplate v1.8.0 // indirect
 	github.com/xo/terminfo v1.3.1 // indirect
