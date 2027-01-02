@@ -32,6 +32,13 @@ docker pull ghcr.io/katbyte/syslog-relay:latest
 
 or `go install github.com/katbyte/syslog-relay@latest`, or a ready-built program from the [releases](https://github.com/katbyte/syslog-relay/releases/latest).
 
+Every release is signed with cosign and carries a record of how it was built. To check a download, or the image:
+
+```bash
+gh attestation verify syslog-relay_*_linux_amd64.tar.gz --repo katbyte/syslog-relay
+gh attestation verify oci://ghcr.io/katbyte/syslog-relay:latest --repo katbyte/syslog-relay
+```
+
 ## Quick start
 
 [`docker-compose.yml`](docker-compose.yml) runs the released image beside VictoriaLogs. Set `SYSLOG_RELAY_LOGS_URL` to VictoriaLogs' address, then:
